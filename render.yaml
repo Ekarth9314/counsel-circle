@@ -19,8 +19,11 @@ services:
         value: "24"
       - key: NODE_ENV
         value: production
+      # Render chain: client -> Cloudflare -> Render edge -> app. X-Forwarded-For
+      # arrives as "client, cloudflare, render-internal": the client is 3 from
+      # the end (checked with GET /api/admin/request-info).
       - key: TRUST_PROXY
-        value: "true"
+        value: "3"
       - key: JWT_SECRET
         generateValue: true       # Render creates a long random secret once
       - key: ADMIN_PASSWORD
