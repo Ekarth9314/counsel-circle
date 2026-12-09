@@ -13,7 +13,7 @@ Then visit `http://localhost:3000` in your web browser. Run the tests with `npm 
 See `counsel-circle/README.md` for full documentation and architecture details.
 
 ### Deploy (Render)
-`render.yaml` describes the whole service: a Node web service with a 1 GB persistent disk for the SQLite database, a health check and auto-deploy on every push.
+`render.yaml` describes the whole service on Render's free plan: a Node web service with a health check. The free plan has no persistent disk, so the database resets to the demo data on every restart; `render.yaml` shows the paid setup that keeps data.
 
 1. In Render: **New + → Blueprint**, connect this GitHub repository.
 2. Fill in the secrets Render asks for:

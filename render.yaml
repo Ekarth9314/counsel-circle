@@ -1,28 +1,24 @@
-# Render Blueprint: one web service with a persistent disk for the SQLite
-# database. In Render: New + > Blueprint > pick this repository.
+# Render Blueprint: one web service on the FREE plan. The free plan has no
+# persistent disk, so the SQLite database is rebuilt from data/store.json on
+# every restart or deploy (sign-ups and cases do not survive). For real users,
+# switch to plan: starter and add the disk block shown at the bottom. In Render: New + > Blueprint > pick this repository.
 # Values marked "sync: false" are secrets: Render asks for them when the
 # Blueprint is created; they are never stored in this file or in git.
 services:
   - type: web
     name: counsel-circle
     runtime: node
-    plan: starter                 # persistent disks need a paid instance
+    plan: free
     rootDir: counsel-circle
     buildCommand: npm install     # no dependencies today; keeps future ones working
     startCommand: node server.js
     healthCheckPath: /api/health
     autoDeploy: true              # every push to the main branch deploys
-    disk:
-      name: data
-      mountPath: /var/data
-      sizeGB: 1
     envVars:
       - key: NODE_VERSION
         value: "24"
       - key: NODE_ENV
         value: production
-      - key: DB_FILE
-        value: /var/data/counsel-circle.db
       - key: TRUST_PROXY
         value: "true"
       - key: JWT_SECRET
@@ -41,3 +37,8 @@ services:
         sync: false
       - key: RAZORPAY_WEBHOOK_SECRET
         sync: false
+
+# Paid setup with data that survives restarts (about $7/month + disk):
+#   plan: starter
+#   disk: { name: data, mountPath: /var/data, sizeGB: 1 }
+#   env:  DB_FILE=/var/data/counsel-circle.db
