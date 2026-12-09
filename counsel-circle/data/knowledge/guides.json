@@ -1,0 +1,251 @@
+{
+  "version": 1,
+  "reviewedOn": "2026-12-09",
+  "disclaimer": "General legal information for India, not legal advice. Laws, limits and fees change and differ between states; an advocate should confirm what applies to a specific case.",
+  "guides": [
+    {
+      "id": "tenant-deposit-refund",
+      "category": "tenant-disputes",
+      "title": "Getting a security deposit back from a landlord",
+      "keywords": ["security deposit", "deposit", "refund", "landlord", "tenant", "rent", "lease", "rent agreement", "move out", "vacate", "deductions", "pg", "flat", "house", "advance"],
+      "summary": "If a landlord keeps your deposit after you vacate, ask in writing first, then send a legal notice, then file a civil recovery suit if needed.",
+      "steps": [
+        "Collect proof: rent agreement, deposit receipt or bank transfer, rent receipts, handover date, photos or video of the flat when you left, and all messages with the landlord.",
+        "Ask for the refund in writing (email or WhatsApp) and give a clear date, for example 7 days. Ask for an itemised list of any deductions.",
+        "If there is no answer, send a legal notice through an advocate demanding the deposit, usually within 15 days. Many disputes settle at this stage.",
+        "If the landlord still does not pay, the advocate can file a civil suit for recovery of the money (with interest) in the court that has jurisdiction, or before the Rent Authority/Rent Court where the state has set one up under its tenancy law."
+      ],
+      "law": "The Model Tenancy Act 2021 caps residential deposits at two months' rent and expects the deposit back at handover, minus lawful dues; it applies only in states that have adopted it. Otherwise the state Rent Control Act and the rent agreement govern. Recovery suits are generally subject to a 3-year limitation period under the Limitation Act 1963.",
+      "deadlines": ["Act well within 3 years of the date the refund became due (Limitation Act).", "Give the landlord a fixed deadline in every written demand."],
+      "documents": ["Rent agreement", "Deposit payment proof", "Rent receipts", "Move-out photos/video and handover proof", "Messages with the landlord"],
+      "typicalCost": "A legal notice package is usually the first step; court recovery costs more and takes longer."
+    },
+    {
+      "id": "tenant-eviction",
+      "category": "tenant-disputes",
+      "title": "Facing eviction or harassment by a landlord",
+      "keywords": ["eviction", "evict", "vacate", "notice to vacate", "lock", "electricity cut", "water cut", "harassment", "landlord", "tenant", "rent increase"],
+      "summary": "A landlord cannot evict you by force, by changing locks or by cutting electricity or water; eviction must follow the notice period in the agreement and the state rent law.",
+      "steps": [
+        "Read the notice period and termination clause in your rent agreement.",
+        "Keep paying rent (by bank transfer, so there is a record) unless an advocate advises otherwise.",
+        "Write down every incident of harassment (dates, photos, messages). Cutting essential supplies or changing locks is not a lawful way to evict.",
+        "Have an advocate reply to any eviction notice in writing. If you are forcibly locked out or supplies are cut, an advocate can seek urgent relief (an injunction) from the court and you can file a police complaint."
+      ],
+      "law": "Eviction is governed by the rent agreement, the state Rent Control Act and, where adopted, the Model Tenancy Act 2021, which lists the grounds for eviction and bars cutting off essential supplies.",
+      "deadlines": ["Reply to a written eviction notice promptly, before the date it gives."],
+      "documents": ["Rent agreement", "Rent payment proof", "The eviction notice", "Evidence of harassment"],
+      "typicalCost": "A reply notice is low cost; urgent court relief is more involved."
+    },
+    {
+      "id": "cheque-bounce-section-138",
+      "category": "cheque-bounce",
+      "title": "Cheque bounced: the Section 138 process and its strict deadlines",
+      "keywords": ["cheque", "check", "bounce", "bounced", "dishonour", "dishonoured", "returned", "insufficient funds", "section 138", "ni act", "negotiable instruments", "return memo", "payment default", "loan"],
+      "summary": "A bounced cheque given for a debt can lead to a criminal complaint under Section 138, but only if every step is taken within strict time limits.",
+      "steps": [
+        "Make sure the cheque was presented to the bank within its validity period (3 months from the date on it).",
+        "Collect the bank's cheque return memo; it states the reason (for example 'funds insufficient').",
+        "Within 30 days of receiving the return memo, send a written demand notice to the person who issued the cheque, asking for payment of the cheque amount.",
+        "The drawer then has 15 days from receiving the notice to pay.",
+        "If they do not pay, file the complaint before the Magistrate within one month after those 15 days end. Missing this window can end the criminal remedy, so do not wait.",
+        "During the case the court can order interim compensation of up to 20% of the cheque amount (Section 143A)."
+      ],
+      "law": "Section 138 of the Negotiable Instruments Act 1881: the offence is punishable with imprisonment of up to 2 years, a fine of up to twice the cheque amount, or both. Section 143A allows interim compensation of up to 20%. A civil suit to recover the money is a separate, additional option.",
+      "deadlines": ["Present the cheque within 3 months of its date.", "Demand notice within 30 days of the bank's return memo.", "15 days for the drawer to pay after receiving the notice.", "Complaint within 1 month after those 15 days."],
+      "documents": ["Original bounced cheque", "Bank return memo", "Copy of the demand notice and postal/courier proof of delivery", "Proof of the underlying debt (agreement, invoice, messages)"],
+      "typicalCost": "The demand notice is the essential first step and should be drafted by an advocate because of the strict format and timelines."
+    },
+    {
+      "id": "consumer-complaint-filing",
+      "category": "consumer-complaints",
+      "title": "Defective product or poor service: filing a consumer complaint",
+      "keywords": ["consumer", "defective", "product", "service", "deficiency", "refund", "replacement", "warranty", "online shopping", "e-commerce", "delivery", "fraud", "hospital", "insurance", "bank", "airline", "consumer forum", "e-daakhil", "commission"],
+      "summary": "Complain to the company in writing first; if it does not resolve the issue, file a complaint before the Consumer Commission, online through e-Daakhil.",
+      "steps": [
+        "Keep the invoice, warranty card, order details and every message with the seller or service provider.",
+        "Raise a written complaint with the company and keep the ticket or complaint number. The National Consumer Helpline (1915) can also mediate.",
+        "Send a legal notice giving the company a deadline to repair, replace or refund.",
+        "If unresolved, file a complaint before the Consumer Commission. Complaints can be filed online through the e-Daakhil portal and you can appear without a lawyer, though an advocate helps with drafting and evidence.",
+        "Choose the commission by the value of goods or services paid: District Commission up to ₹50 lakh, State Commission from ₹50 lakh up to ₹2 crore, National Commission above ₹2 crore (limits notified in 2021)."
+      ],
+      "law": "Consumer Protection Act 2019. Unfair trade practices and deficiency in service are covered, including e-commerce. Complaints must be filed within 2 years of the cause of action (Section 69), unless the delay is condoned.",
+      "deadlines": ["File within 2 years of the problem arising."],
+      "documents": ["Invoice or bill", "Warranty card", "Order/booking confirmation", "Complaint emails and ticket numbers", "Photos of the defect", "Legal notice and the company's reply"],
+      "typicalCost": "Filing fees are low and nil for smaller claims; a legal notice often produces a settlement without filing."
+    },
+    {
+      "id": "employment-unpaid-salary",
+      "category": "employment-labor",
+      "title": "Unpaid salary, final settlement or wrongful termination",
+      "keywords": ["salary", "wages", "unpaid", "not paid", "final settlement", "full and final", "fnf", "termination", "fired", "terminated", "dismissal", "resignation", "notice period", "relieving letter", "experience letter", "employer", "job"],
+      "summary": "Demand the dues in writing, then send a legal notice; depending on your role and salary, the Labour Commissioner, a labour court or a civil court can enforce payment.",
+      "steps": [
+        "Collect your offer/appointment letter, payslips, bank statements showing salary credits, attendance records, resignation or termination letter and emails.",
+        "Write to HR asking for the exact amounts due (salary, leave encashment, bonus, full-and-final settlement) with a deadline.",
+        "Send a legal notice through an advocate. Employers often settle at this stage.",
+        "Next forum depends on your role: workers covered by labour laws can approach the Labour Commissioner or labour court; managerial employees usually file a civil suit for recovery based on the employment contract.",
+        "For wrongful termination, the remedy depends on whether you are a 'workman' under labour law; an advocate should check this first."
+      ],
+      "law": "Wage payment is governed by the Code on Wages 2019 (replacing the Payment of Wages Act and related laws) together with the Industrial Disputes framework for 'workmen'. Your employment contract governs notice periods and settlement terms.",
+      "deadlines": ["Raise claims promptly; civil recovery is generally limited to 3 years."],
+      "documents": ["Appointment letter and contract", "Payslips", "Bank statements", "Resignation/termination letter", "Emails with HR"],
+      "typicalCost": "A legal notice is usually the most cost-effective first step."
+    },
+    {
+      "id": "employment-gratuity-pf",
+      "category": "employment-labor",
+      "title": "Gratuity and Provident Fund (PF) not paid",
+      "keywords": ["gratuity", "pf", "provident fund", "epf", "epfo", "uan", "pension", "withdrawal", "employer"],
+      "summary": "Unpaid gratuity can be claimed from the employer and then before the Controlling Authority; PF problems go through the EPFO grievance system.",
+      "steps": [
+        "Check eligibility: gratuity generally needs 5 years of continuous service (shorter for some fixed-term employees under the newer labour codes; an advocate can confirm).",
+        "Apply to the employer in writing for gratuity and keep proof of the application.",
+        "If not paid, apply to the Controlling Authority (the labour department) for a determination and direction to pay, with interest.",
+        "For PF, check your passbook on the EPFO member portal using your UAN, and raise a grievance on the EPFiGMS portal if contributions are missing or a withdrawal is stuck."
+      ],
+      "law": "Payment of Gratuity Act 1972 (now consolidated into the Code on Social Security 2020) and the Employees' Provident Funds scheme administered by EPFO.",
+      "deadlines": ["Apply to the employer soon after gratuity becomes payable; delays need explanation before the authority."],
+      "documents": ["Appointment and relieving letters", "Salary slips", "UAN and PF passbook", "Written gratuity application"],
+      "typicalCost": "Usually handled through a notice and an application to the authority."
+    },
+    {
+      "id": "workplace-harassment-posh",
+      "category": "employment-labor",
+      "title": "Sexual harassment at work (POSH)",
+      "keywords": ["harassment", "sexual harassment", "posh", "internal committee", "icc", "ic", "workplace", "colleague", "manager"],
+      "summary": "Complain in writing to your employer's Internal Committee, within 3 months of the incident (extendable by 3 more months for good reason).",
+      "steps": [
+        "Write down what happened, with dates, places, witnesses and any messages.",
+        "Submit a written complaint to the Internal Committee (IC). If the employer has no IC (fewer than 10 employees) or the complaint is against the employer, approach the Local Committee of the district.",
+        "The committee must complete its inquiry within 90 days. You may ask for interim relief such as a transfer.",
+        "Criminal offences can also be reported to the police; an advocate can advise on both routes together."
+      ],
+      "law": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act 2013 (POSH Act).",
+      "deadlines": ["Complaint within 3 months of the incident (or the last incident), extendable by 3 months."],
+      "documents": ["Written account of incidents", "Messages/emails", "Names of witnesses"],
+      "typicalCost": "Filing with the IC is free; legal help with drafting is advisable."
+    },
+    {
+      "id": "property-rera-delay",
+      "category": "property-disputes",
+      "title": "Builder delayed possession of a flat (RERA)",
+      "keywords": ["builder", "developer", "possession", "delay", "delayed", "rera", "flat", "apartment", "project", "refund", "interest", "booking amount", "allotment"],
+      "summary": "If a builder misses the promised possession date, you can complain to the state RERA authority for a refund with interest or interest for every month of delay.",
+      "steps": [
+        "Check that the project is registered on your state's RERA website and note the registration number and promised completion date.",
+        "Collect the allotment letter, builder-buyer agreement, payment receipts and the builder's communications about the delay.",
+        "Write to the builder asking for possession or a refund with interest.",
+        "File a complaint with the state RERA authority (online on its portal). Under Section 18 you can either withdraw and claim a refund with interest, or stay in the project and claim interest for each month of delay until possession."
+      ],
+      "law": "Real Estate (Regulation and Development) Act 2016: Section 18 (refund or interest for delay) and Section 31 (complaints to the Authority). A consumer complaint may be an alternative route for homebuyers.",
+      "deadlines": ["Complain promptly once the promised date passes; interest keeps accruing, but evidence and options weaken with time."],
+      "documents": ["Allotment letter", "Builder-buyer agreement", "Payment receipts", "RERA registration details", "Builder's letters about the delay"],
+      "typicalCost": "RERA complaint fees are modest; advocate drafting improves the claim."
+    },
+    {
+      "id": "property-title-check",
+      "category": "property-disputes",
+      "title": "Checking a property's title before buying",
+      "keywords": ["title", "title deed", "sale deed", "encumbrance", "ec", "khata", "mutation", "property", "land", "plot", "buy", "purchase", "verification", "due diligence"],
+      "summary": "Before paying for a property, have an advocate verify the chain of title for at least 30 years, the encumbrance certificate and approvals.",
+      "steps": [
+        "Get copies of the title documents: the current sale deed and earlier deeds (the chain of title, ideally 30 years).",
+        "Obtain an Encumbrance Certificate from the Sub-Registrar's office to check for mortgages and registered charges.",
+        "Check mutation/khata records, property tax receipts and approved building plans.",
+        "Have an advocate issue a written title opinion before you sign or pay a large advance."
+      ],
+      "law": "Transfer of Property Act 1882 and the Registration Act 1908; local revenue and municipal records.",
+      "deadlines": ["Complete verification before signing an agreement or paying a large advance."],
+      "documents": ["Sale deeds (chain of title)", "Encumbrance Certificate", "Khata/mutation records", "Tax receipts", "Approved plans"],
+      "typicalCost": "A title verification report is far cheaper than a dispute after purchase."
+    },
+    {
+      "id": "legal-notice-basics",
+      "category": "general",
+      "title": "What a legal notice is and why it is usually the first step",
+      "keywords": ["legal notice", "notice", "demand notice", "advocate notice", "reply", "send notice", "first step", "settle", "settlement"],
+      "summary": "A legal notice is a formal written demand sent by an advocate. It records your claim and deadline and often leads to a settlement without court.",
+      "steps": [
+        "The advocate drafts the notice with the facts, the law relied on, your demand and a deadline.",
+        "It is sent by registered post/speed post or courier (and often email), and proof of delivery is kept.",
+        "For some claims, such as cheque bounce, a notice is legally required before going to court.",
+        "If the other side replies or offers to settle, your advocate advises whether to accept; if not, the notice becomes evidence in the next step."
+      ],
+      "law": "Required by statute for some claims (for example Section 138 of the Negotiable Instruments Act, and suits against the government under Section 80 of the Civil Procedure Code); good practice for most others.",
+      "deadlines": ["Statutory deadlines apply for some notices (cheque bounce: within 30 days of the bank's return memo)."],
+      "documents": ["The facts in writing", "Supporting documents for your claim"],
+      "typicalCost": "Usually the lowest-cost package an advocate offers."
+    },
+    {
+      "id": "platform-escrow-milestones",
+      "category": "platform",
+      "title": "How escrow and milestones work on Counsel Circle",
+      "keywords": ["escrow", "milestone", "release", "approve", "deliverable", "payment held", "funded", "under review", "released", "payout", "how it works", "fee", "commission", "platform fee", "lawyer paid", "advocate paid", "get paid", "when paid", "release money"],
+      "summary": "Your payment is held in escrow; the advocate is paid only after you review and approve the deliverable for each milestone.",
+      "steps": [
+        "When you book an advocate, you pay the package price. The money is held in escrow, not paid to the advocate yet.",
+        "The advocate accepts the case and works on the first milestone (for example a legal notice).",
+        "When the advocate uploads the deliverable, the milestone moves to 'under review'.",
+        "You review it and click 'Approve Deliverable' to release the milestone payment to the advocate. Until you approve, the money stays in escrow.",
+        "The platform fee (shown when booking, currently 12%) is included in the package price."
+      ],
+      "law": "",
+      "deadlines": [],
+      "documents": [],
+      "typicalCost": ""
+    },
+    {
+      "id": "platform-payments",
+      "category": "platform",
+      "title": "Payments: pending, failed and retried payments",
+      "keywords": ["payment", "pay", "paid", "pending", "awaiting payment", "failed", "declined", "upi", "card", "razorpay", "checkout", "retry", "complete payment", "money deducted", "charged"],
+      "summary": "A booking is confirmed only after the payment is verified. If a payment fails or the window is closed, open the case and use 'Complete Payment'.",
+      "steps": [
+        "After choosing an advocate and package, you are taken to the secure checkout. The amount is set by the server from the advocate's package.",
+        "While the case shows 'awaiting payment', the advocate does not see it yet.",
+        "If the payment failed or you closed the window, open the case and click 'Complete Payment' to get a fresh payment order. Earlier unpaid orders are cancelled.",
+        "If money was deducted but the case still shows 'awaiting payment', wait a few minutes: the payment provider confirms payments to us directly as well. If it stays unpaid, contact support with the payment reference; a payment for a cancelled order is flagged for refund."
+      ],
+      "law": "",
+      "deadlines": [],
+      "documents": ["Payment reference (payment id) from your bank or UPI app"],
+      "typicalCost": ""
+    },
+    {
+      "id": "platform-case-stages",
+      "category": "platform",
+      "title": "What each case status means",
+      "keywords": ["status", "stage", "intake", "matching", "booked", "in progress", "closed", "accepted", "declined", "waiting", "what next", "next step", "progress", "update"],
+      "summary": "A case moves from intake, to payment, to the advocate's review, to work in progress, to closure with your review.",
+      "steps": [
+        "Intake: the case brief exists but no advocate is booked yet.",
+        "Awaiting payment: an advocate is chosen; the case is confirmed once payment is verified.",
+        "Booked: paid and held in escrow; waiting for the advocate to accept.",
+        "Matching: the advocate declined, so the case is being routed to the next best verified advocate. Your escrow stays protected.",
+        "In progress: the advocate accepted and is working on the milestones.",
+        "Closed: you closed the matter and left a review."
+      ],
+      "law": "",
+      "deadlines": [],
+      "documents": [],
+      "typicalCost": ""
+    },
+    {
+      "id": "platform-advocate-verification",
+      "category": "platform",
+      "title": "How advocates are verified",
+      "keywords": ["verified", "verification", "bar council", "bar id", "enrolment", "advocate", "lawyer", "genuine", "trust", "pending"],
+      "summary": "Every advocate's Bar Council enrolment ID is checked by the platform before they can accept cases.",
+      "steps": [
+        "Advocates register with their State Bar Council enrolment number.",
+        "The compliance team checks the enrolment before approving the profile; until then it shows as pending and cannot accept cases.",
+        "Only verified advocates who are accepting new cases can be booked."
+      ],
+      "law": "Advocates Act 1961: only advocates enrolled with a State Bar Council may practise law in India.",
+      "deadlines": [],
+      "documents": [],
+      "typicalCost": ""
+    }
+  ]
+}

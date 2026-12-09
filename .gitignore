@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Secrets - never commit real keys
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# SQLite database (data/store.json is the seed that fills it on first start)
+*.db
+*.db-wal
+*.db-shm

@@ -1,0 +1,356 @@
+{
+  "categories": [
+    {
+      "id": "tenant-disputes",
+      "name": "Tenant & Rental Disputes",
+      "slug": "tenant-rent",
+      "icon": "Home",
+      "description": "Security deposit recovery, illegal eviction threats, arbitrary rent hikes, lease agreement violations.",
+      "statute": "Model Tenancy Act & State Rent Control Acts",
+      "typicalNoticeWindowDays": 15
+    },
+    {
+      "id": "cheque-bounce",
+      "name": "Cheque Bounce & Debt Recovery",
+      "slug": "cheque-bounce",
+      "icon": "CreditCard",
+      "description": "Cheque dishonour under Section 138 NI Act, loan recovery, unpaid contractor/freelance invoices.",
+      "statute": "Section 138, Negotiable Instruments Act 1881",
+      "typicalNoticeWindowDays": 30
+    },
+    {
+      "id": "consumer-complaints",
+      "name": "Consumer Complaints & Service Deficiency",
+      "slug": "consumer-complaints",
+      "icon": "ShoppingBag",
+      "description": "Defective electronics/vehicles, airline cancellation refunds, unfair trade practices, e-commerce fraud.",
+      "statute": "Consumer Protection Act 2019 (NCDRC/DCDRC)",
+      "typicalNoticeWindowDays": 30
+    },
+    {
+      "id": "employment-labor",
+      "name": "Employment & Labor Disputes",
+      "slug": "employment",
+      "icon": "Briefcase",
+      "description": "Wrongful termination, unpaid gratuity, severance disputes, non-compete clause enforceability.",
+      "statute": "Industrial Disputes Act & Payment of Gratuity Act",
+      "typicalNoticeWindowDays": 15
+    },
+    {
+      "id": "property-disputes",
+      "name": "Property & Title Verification",
+      "slug": "property",
+      "icon": "FileCheck",
+      "description": "Title deeds scrutiny, boundary encroachment, inheritance partition, builder delay in possession.",
+      "statute": "Transfer of Property Act & RERA",
+      "typicalNoticeWindowDays": 45
+    }
+  ],
+  "users": [
+    {
+      "id": "user-lawyer-1",
+      "name": "Adv. Ananya Deshmukh",
+      "email": "ananya.law@counselcircle.org",
+      "phone": "+91 98220 54321",
+      "role": "lawyer",
+      "city": "Bengaluru",
+      "language": "English",
+      "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80",
+      "password": "scrypt$16384$8$1$ev+r/wGfCwsyN3dpZIRVAQ==$YppHpD8N4oXCi0RIzKXO0mV07Q2WGeIp6htXDsGD1ac2qklCfqLYDYoVtmXaIaeenRqs5JFWjX4BCf/0IxJH4A=="
+    },
+    {
+      "id": "user-lawyer-2",
+      "name": "Adv. Rajesh K. Verma",
+      "email": "rajesh.verma@advocate.in",
+      "phone": "+91 97110 98765",
+      "role": "lawyer",
+      "city": "Bengaluru",
+      "language": "Hindi",
+      "avatar": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=200&q=80",
+      "password": "scrypt$16384$8$1$3b5ZJATtCwI1BLMvXBhgfA==$QdIGYb1HfRuV8CGKUh6h5wSZyIZuXqUq0LpGddoaiW6gaGGrta9zVaw+iL/gQSdWllHZancqrdy1HJcfJjfu2Q=="
+    },
+    {
+      "id": "user-lawyer-3",
+      "name": "Adv. Sneha Iyer",
+      "email": "sneha.iyer@legalhub.in",
+      "phone": "+91 94440 12345",
+      "role": "lawyer",
+      "city": "Bengaluru",
+      "language": "Kannada",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80",
+      "password": "scrypt$16384$8$1$ZvesvpinaM2zbuuA5Hen7Q==$jALjV0jJTux1MZCYT1/av1BdeiRZmRvrTXIsFwZkGRknqBcptEGSVgwZKlLkupixaEDl7+w5H41Xv2Cy8qrqcA=="
+    },
+    {
+      "id": "user-lawyer-4",
+      "name": "Adv. Vikram Malhotra",
+      "email": "vikram.malhotra@delhicourt.org",
+      "phone": "+91 98100 77665",
+      "role": "lawyer",
+      "city": "Delhi",
+      "language": "Hindi",
+      "avatar": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=200&q=80",
+      "password": "scrypt$16384$8$1$GY4xHkZ2vp6RQUNM81kVzg==$dnP4dU3iMI7l97x/Fe+mh7J+GVK2Ix3SCIuxKgroUlqQBm4hNXdOL2F6byRcRQVcyf2j3fmqP/oWuCuOmbjfVA=="
+    },
+    {
+      "id": "user-lawyer-5",
+      "name": "Adv. Harshvardhan Rao",
+      "email": "harsh.rao@lawpartners.com",
+      "phone": "+91 98450 33221",
+      "role": "lawyer",
+      "city": "Bengaluru",
+      "language": "English",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80",
+      "password": "scrypt$16384$8$1$SUgqq0H6undQ1Bz3gimqFg==$B34QCs27MQs4Pf9M3BNMwNAQWZtH/TjD2/DCC8Kwz+r7ERy9F7vpbbxG6Pup8UnlyXrbMmp2Ykeif7J9CEMWHA=="
+    },
+    {
+      "id": "user-admin-1",
+      "name": "Justice Desk Administrator",
+      "username": "ekarth9314",
+      "email": "ekarth9314",
+      "adminId": "ekarth9314",
+      "phone": "+91 80 4000 8800",
+      "role": "admin",
+      "city": "Bengaluru",
+      "language": "English",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80",
+      "password": "scrypt$16384$8$1$T/5Smhz1VxeDo/xPUr2UPQ==$Jy4yyucUfjQm6ZAjrTWkcy+aJuO2q0hOyrsLQ7iKG24FljNUrHpScMs7ZDEcJ+XAs5PgzuIf1hCaxN0Abz7qvg=="
+    }
+  ],
+  "lawyers": [
+    {
+      "id": "lawyer-1",
+      "userId": "user-lawyer-1",
+      "name": "Adv. Ananya Deshmukh",
+      "barId": "KAR/1842/2015",
+      "verificationStatus": "verified",
+      "experienceYears": 9,
+      "categories": [
+        "tenant-disputes",
+        "property-disputes",
+        "consumer-complaints"
+      ],
+      "courts": [
+        "Karnataka High Court",
+        "City Civil Court Bengaluru",
+        "Bengaluru Urban Consumer Forum"
+      ],
+      "languages": [
+        "English",
+        "Hindi",
+        "Kannada"
+      ],
+      "city": "Bengaluru",
+      "bio": "Specialized in real estate tenancy conflicts, residential lease enforcement, and landlord-tenant arbitration. Known for quick 15-day pre-litigation settlement notices.",
+      "consultationFee": 800,
+      "packages": [
+        {
+          "id": "pkg-101",
+          "title": "Tenancy Legal Notice & Demand",
+          "description": "Comprehensive legal notice drafting, statutory citation, dispatched via registered speed post with tracking.",
+          "price": 2500,
+          "duration": "2 business days"
+        },
+        {
+          "id": "pkg-102",
+          "title": "Lease Review & Eviction Defense",
+          "description": "Full contract forensic analysis, response to landlord notices, representation in mediation.",
+          "price": 6000,
+          "duration": "5 business days"
+        }
+      ],
+      "rating": 4.9,
+      "reviewsCount": 42,
+      "completedCases": 58,
+      "settledCount": 51,
+      "responseTimeMinutes": 15,
+      "acceptingCases": true,
+      "verifiedDate": "2023-01-15"
+    },
+    {
+      "id": "lawyer-2",
+      "userId": "user-lawyer-2",
+      "name": "Adv. Rajesh K. Verma",
+      "barId": "KAR/2310/2012",
+      "verificationStatus": "verified",
+      "experienceYears": 12,
+      "categories": [
+        "cheque-bounce",
+        "consumer-complaints"
+      ],
+      "courts": [
+        "Chief Metropolitan Magistrate Court Bengaluru",
+        "Karnataka High Court"
+      ],
+      "languages": [
+        "Hindi",
+        "English"
+      ],
+      "city": "Bengaluru",
+      "bio": "Expert in Section 138 Negotiable Instruments Act and commercial debt recovery. Over 120+ successful summons filings and out-of-court settlements.",
+      "consultationFee": 1000,
+      "packages": [
+        {
+          "id": "pkg-201",
+          "title": "Sec 138 Statutory Demand Notice",
+          "description": "Mandatory 30-day statutory legal notice for dishonoured cheque with postal tracking record.",
+          "price": 3000,
+          "duration": "24 hours"
+        },
+        {
+          "id": "pkg-202",
+          "title": "Criminal Complaint Filing under Sec 138",
+          "description": "Full drafting and filing before the Judicial Magistrate with sworn affidavit.",
+          "price": 8500,
+          "duration": "7 business days"
+        }
+      ],
+      "rating": 4.8,
+      "reviewsCount": 64,
+      "completedCases": 79,
+      "settledCount": 70,
+      "responseTimeMinutes": 35,
+      "acceptingCases": true,
+      "verifiedDate": "2022-08-10"
+    },
+    {
+      "id": "lawyer-3",
+      "userId": "user-lawyer-3",
+      "name": "Adv. Sneha Iyer",
+      "barId": "KAR/3055/2018",
+      "verificationStatus": "verified",
+      "experienceYears": 6,
+      "categories": [
+        "tenant-disputes",
+        "consumer-complaints",
+        "employment-labor"
+      ],
+      "courts": [
+        "Consumer Disputes Redressal Commission",
+        "City Civil Court"
+      ],
+      "languages": [
+        "English",
+        "Kannada",
+        "Tamil"
+      ],
+      "city": "Bengaluru",
+      "bio": "Compassionate and assertive consumer advocate fighting against predatory landlords and corporate service deficiencies. Fast turnarounds and budget-friendly fixed packages.",
+      "consultationFee": 500,
+      "packages": [
+        {
+          "id": "pkg-301",
+          "title": "Consumer Redressal Formal Notice",
+          "description": "Statutory pre-litigation notice to vendor/landlord demanding immediate refund or replacement.",
+          "price": 1800,
+          "duration": "2 business days"
+        },
+        {
+          "id": "pkg-302",
+          "title": "DCDRC Consumer Forum Petition Filing",
+          "description": "End-to-end e-daakhil filing with supporting evidence memo.",
+          "price": 5000,
+          "duration": "4 business days"
+        }
+      ],
+      "rating": 4.9,
+      "reviewsCount": 31,
+      "completedCases": 39,
+      "settledCount": 36,
+      "responseTimeMinutes": 20,
+      "acceptingCases": true,
+      "verifiedDate": "2023-04-20"
+    },
+    {
+      "id": "lawyer-4",
+      "userId": "user-lawyer-4",
+      "name": "Adv. Vikram Malhotra",
+      "barId": "D/982/2010",
+      "verificationStatus": "verified",
+      "experienceYears": 14,
+      "categories": [
+        "cheque-bounce",
+        "property-disputes"
+      ],
+      "courts": [
+        "Delhi High Court",
+        "Saket District Court",
+        "Patiala House Courts"
+      ],
+      "languages": [
+        "English",
+        "Hindi",
+        "Punjabi"
+      ],
+      "city": "Delhi",
+      "bio": "Senior civil litigator specializing in commercial contracts, recovery suits (Order 37 CPC), and real estate title litigation.",
+      "consultationFee": 1500,
+      "packages": [
+        {
+          "id": "pkg-401",
+          "title": "Comprehensive Legal Notice & Asset Trace",
+          "description": "Multi-tier demand notice with legal audit of debtor assets.",
+          "price": 4500,
+          "duration": "3 business days"
+        }
+      ],
+      "rating": 4.7,
+      "reviewsCount": 85,
+      "completedCases": 110,
+      "settledCount": 98,
+      "responseTimeMinutes": 60,
+      "acceptingCases": true,
+      "verifiedDate": "2021-11-05"
+    },
+    {
+      "id": "lawyer-5",
+      "userId": "user-lawyer-5",
+      "name": "Adv. Harshvardhan Rao",
+      "barId": "KAR/4120/2021",
+      "verificationStatus": "pending",
+      "experienceYears": 3,
+      "categories": [
+        "tenant-disputes",
+        "employment-labor"
+      ],
+      "courts": [
+        "City Civil Court Bengaluru",
+        "Labour Court"
+      ],
+      "languages": [
+        "English",
+        "Hindi",
+        "Telugu"
+      ],
+      "city": "Bengaluru",
+      "bio": "Dedicated young practitioner assisting startup employees, tenants, and small creators with transparent digital legal consultations.",
+      "consultationFee": 400,
+      "packages": [
+        {
+          "id": "pkg-501",
+          "title": "Security Deposit Recovery Letter",
+          "description": "Standard attorney demand letter citing state rental tribunal rules.",
+          "price": 1500,
+          "duration": "24 hours"
+        }
+      ],
+      "rating": 4.6,
+      "reviewsCount": 9,
+      "completedCases": 12,
+      "settledCount": 11,
+      "responseTimeMinutes": 10,
+      "acceptingCases": false,
+      "verifiedDate": "2026-11-15"
+    }
+  ],
+  "cases": [],
+  "milestones": [],
+  "case_messages": [],
+  "reviews": [],
+  "disputes": [],
+  "adminSettings": {
+    "platformCommissionPercent": 12,
+    "escrowAutoReleaseDays": 7,
+    "strictBarVerificationRequired": true,
+    "aiSafetyFilterActive": true
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "counsel-circle",
+  "version": "1.0.0",
+  "description": "Counsel Circle - AI Legal Triage & Verified Advocate Matching Marketplace",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node test-unit.js && node test-passwords.js && node test-jwt.js && node test-chat.js && node test-auth-api.js && node test-permissions.js && node test-state.js && node test-google.js && node test-protections.js && node test-database.js && node test-routing.js && node test-payments.js && node test-assistant.js && node test-email-code.js && node test-bootstrap.js",
+    "migrate:passwords": "node scripts/hash-existing-passwords.js"
+  },
+  "keywords": [
+    "legal-tech",
+    "ai-intake",
+    "lawyer-matching",
+    "escrow-milestones",
+    "case-tracker"
+  ],
+  "author": "Counsel Circle Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}

@@ -1,0 +1,7 @@
+# Store text files with LF line endings in the repo, whatever the OS
+* text=auto eol=lf
+
+# Binary files: never touch
+*.pdf binary
+*.png binary
+*.jpg binary
