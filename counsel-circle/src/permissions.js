@@ -52,11 +52,19 @@ function publicLawyer(lawyer) {
  * @param user           signed-in user, or null for a guest
  * @param includeCaseId  an UNCLAIMED guest case the caller created (they know its random UUID)
  */
+// An advocate's photo is stored on their user record; the marketplace cards
+// read it from the advocate profile, so copy it across (a public photo only).
+function withAvatar(lawyer, users) {
+  if (lawyer.avatar) return lawyer;
+  const owner = users.find(u => u.id === lawyer.userId);
+  return owner && owner.avatar ? { ...lawyer, avatar: owner.avatar } : lawyer;
+}
+
 function buildVisibleState(store, user, includeCaseId) {
   const all = {
     categories: store.categories || [],
     users: store.users || [],
-    lawyers: store.lawyers || [],
+    lawyers: (store.lawyers || []).map(l => withAvatar(l, store.users || [])),
     cases: store.cases || [],
     milestones: store.milestones || [],
     case_messages: store.case_messages || [],

@@ -49,6 +49,11 @@ const lawyers = () => readStore().users.filter(u => u.role === 'lawyer');
     const again = await secureAccountsOnStartup({ env: { NODE_ENV: 'production', ADMIN_PASSWORD: NEW }, log: quiet });
     check(!again.changed, 'a restart with the same value changes nothing');
 
+    console.log('[Advocate photos]');
+    const { buildVisibleState } = require('./src/permissions');
+    const shown = buildVisibleState(readStore(), null).lawyers;
+    check(shown.length > 0 && shown.every(l => /^https:\/\//.test(l.avatar || '')), 'marketplace advocates carry the photo from their user record');
+
     console.log('[Health check]');
     const { requestListener } = require('./src/app');
     const http = require('http');
